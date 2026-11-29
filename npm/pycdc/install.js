@@ -14,15 +14,15 @@ const ASSETS = {
   "darwin-arm64": {
     bins: {
       "pycdas": {
-        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdas-aarch64-macos",
-        sha256: "a7aeed99eb8cd298c1c5f9705b32824346ed06d25cee2b83ea8bd142c92b665c",
+        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdas-aarch64-macos",
+        sha256: "b5b199be298ed381e18905f01754a43ae666001621cb04c777c619359f76bd57",
         archive: "raw",
         member: null,
         env_prefix: "PYCDAS",
       },
       "pycdc": {
-        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdc-aarch64-macos",
-        sha256: "baba4cde955fc30c36e8275c2d091a2fe852e03440c8559399f57c16f7bacf1c",
+        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdc-aarch64-macos",
+        sha256: "eedfde64edba5e56cd2c65dca58fce7a2edc99e54909ec2dc078fa956b3f71cd",
         archive: "raw",
         member: null,
         env_prefix: "PYCDC",
@@ -32,15 +32,15 @@ const ASSETS = {
   "darwin-x64": {
     bins: {
       "pycdas": {
-        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdas-x86_64-macos",
-        sha256: "81c24e01126361d647ba63cff1ab4b5dc5df78f9398772531250010b36f21410",
+        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdas-x86_64-macos",
+        sha256: "fa28f722c6f6edee71154192efe44a1332de52b4fed394efeaa0db44c8e933ed",
         archive: "raw",
         member: null,
         env_prefix: "PYCDAS",
       },
       "pycdc": {
-        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdc-x86_64-macos",
-        sha256: "bc3c36ba6a9847595adca2ef43cd0616159a5aeae02afcdff0dc29f67b4d4d2f",
+        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdc-x86_64-macos",
+        sha256: "8fee3f1af98ee63cd9de005fe1eec1073faf0916bde4b3ddd34a31b0d63fec70",
         archive: "raw",
         member: null,
         env_prefix: "PYCDC",
@@ -50,15 +50,15 @@ const ASSETS = {
   "linux-arm64": {
     bins: {
       "pycdas": {
-        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdas-aarch64-linux",
-        sha256: "3d45013086cfc01fc75667177c9d5af733028015c80e9a2d8d06f077fc674940",
+        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdas-aarch64-linux",
+        sha256: "6c20194d8274a42a62b16e117111675dda0ba83f23559d9c3eff2bfc63b25fa7",
         archive: "raw",
         member: null,
         env_prefix: "PYCDAS",
       },
       "pycdc": {
-        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdc-aarch64-linux",
-        sha256: "6d717ca386dfd03905c9d1adba2274672eed2a286c1345e19ad0f9fd9a4c5347",
+        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdc-aarch64-linux",
+        sha256: "5d0f44660b0c08568de50f1230638ab8691b4eab45b9ef7f0123550b39ba4a57",
         archive: "raw",
         member: null,
         env_prefix: "PYCDC",
@@ -68,15 +68,15 @@ const ASSETS = {
   "linux-x64": {
     bins: {
       "pycdas": {
-        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdas-x86_64-linux",
-        sha256: "04ee19b0f4b19472509f2da2e03857b9c66a680f265974318aa2a6557318cadd",
+        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdas-x86_64-linux",
+        sha256: "d3c550a52dce401641ce95c9b243f94568ad75bede8e70da1eafd16eee9c9dfb",
         archive: "raw",
         member: null,
         env_prefix: "PYCDAS",
       },
       "pycdc": {
-        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdc-x86_64-linux",
-        sha256: "d6ddaca319e78f74f196a9533e5144d48c4a7fe7723b895d4c4428febe2c9be8",
+        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdc-x86_64-linux",
+        sha256: "7582aa9a3c86baafaf6524c8ee612f5b7869454b2596a55ef1588dd69cdb0941",
         archive: "raw",
         member: null,
         env_prefix: "PYCDC",
@@ -86,15 +86,15 @@ const ASSETS = {
   "win32-arm64": {
     bins: {
       "pycdas": {
-        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdas-aarch64-windows.exe",
-        sha256: "0fe56f0df6fe9a6557bbd008d5f044a2aaf348b1486f155501a59344381d6c24",
+        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdas-aarch64-windows.exe",
+        sha256: "95f52eb7f3a7cee5868f974d572f1de7a942709d983cc9729c9c4dd1a6beba6f",
         archive: "raw",
         member: null,
         env_prefix: "PYCDAS",
       },
       "pycdc": {
-        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdc-aarch64-windows.exe",
-        sha256: "f16fdb7eba59ed0817d6b1935d66537a435bbe55a07c5aca9838dcd00f4eb924",
+        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdc-aarch64-windows.exe",
+        sha256: "dedbcad191da24ed372128d48a35e932f7c2e7b1d8b299e965fddc00d07de2f1",
         archive: "raw",
         member: null,
         env_prefix: "PYCDC",
@@ -104,15 +104,15 @@ const ASSETS = {
   "win32-x64": {
     bins: {
       "pycdas": {
-        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdas-x86_64-windows.exe",
-        sha256: "41eab99c458dd78b0e581fa197a6e39d699338acd3c11d10e0a08670bec923ba",
+        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdas-x86_64-windows.exe",
+        sha256: "bd584a00b4b9f1c0cb05939b5fb92a11c07cc567fcb34b901fe5b70f8fcd2496",
         archive: "raw",
         member: null,
         env_prefix: "PYCDAS",
       },
       "pycdc": {
-        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.2/pycdc-x86_64-windows.exe",
-        sha256: "75cd88161a00b9a46a9a06ac1f7c9965d90d2df1f0f28c7d084a67799501fbdc",
+        url: "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdc-x86_64-windows.exe",
+        sha256: "8b01317cf4a8d098d65dacd38aecdcdd814b69481fec681da7b79575118e1645",
         archive: "raw",
         member: null,
         env_prefix: "PYCDC",
