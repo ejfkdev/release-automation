@@ -264,38 +264,38 @@ sha256 = "05cba23090eb23e6bbc4d3d1ec3faea43f194b58e058d92e55e58fb1a5dcad28"
 size = 3009840
 
 ["jscd"]
-version = "0.3.3"
-tag = "v0.3.3"
+version = "0.3.4"
+tag = "v0.3.4"
 
 [jscd.targets."aarch64-apple-darwin"."jscd"]
-name = "jscd-v0.3.3-macos-arm64"
-sha256 = "e9d602ee0567e245fbd96075589c31d6da91d66bd194448308837ff0daed32b8"
-size = 6824864
+name = "jscd-v0.3.4-macos-arm64"
+sha256 = "eb30f65defe0f29b6a95e3e721d076bc9bb1c935e0630bffaae4631a19804d56"
+size = 6825040
 
 [jscd.targets."aarch64-pc-windows-msvc"."jscd"]
-name = "jscd-v0.3.3-windows-arm64.exe"
-sha256 = "19c5b8e562eb84d283970df042ffcf5d1d0ca953fedae8acf15e9373c0809f69"
-size = 949248
+name = "jscd-v0.3.4-windows-arm64.exe"
+sha256 = "5280a8934079e7d25efa0612cbbf2ac1cffd42044d8687f5f4edd592eb4645d3"
+size = 951808
 
 [jscd.targets."aarch64-unknown-linux-gnu"."jscd"]
-name = "jscd-v0.3.3-linux-arm64"
-sha256 = "f7d7fe9de6673fec342de297ebad971647e7d33eafe7a88cae9aa5d18c456758"
-size = 1018132
+name = "jscd-v0.3.4-linux-arm64"
+sha256 = "0af8453353d174b2050e379a2d12ced5d738b62792fc9cfbc39f066d07af501f"
+size = 1020176
 
 [jscd.targets."x86_64-apple-darwin"."jscd"]
-name = "jscd-v0.3.3-macos-amd64"
-sha256 = "8859add297088a06f6eaa69b520d20b7f9ad1ef39962fd0850c524af416cf3ee"
-size = 7048600
+name = "jscd-v0.3.4-macos-amd64"
+sha256 = "36516a7956f9e9df73ca3c3a889e2f6cc9976a24d0e26eacf7b16e5948839194"
+size = 7057800
 
 [jscd.targets."x86_64-pc-windows-msvc"."jscd"]
-name = "jscd-v0.3.3-windows-amd64.exe"
-sha256 = "16e868dfcdcbcc0d7d836b13ce404f79742629adfab4a83109cfd2cd369eade9"
-size = 1080320
+name = "jscd-v0.3.4-windows-amd64.exe"
+sha256 = "638694cff02b6bbbf5e850f5026002c0db8cded590a7b51321eb311bc691595f"
+size = 1083392
 
 [jscd.targets."x86_64-unknown-linux-gnu"."jscd"]
-name = "jscd-v0.3.3-linux-amd64"
-sha256 = "37a47a41c2cdef0787f7e00bf3fac38ac2a2df9bf90cbcefc0aa70b1d3695d65"
-size = 1212344
+name = "jscd-v0.3.4-linux-amd64"
+sha256 = "3ad834e016c6887da0025561cd5b3193f07712bc5a314e1030b15dc6df449da3"
+size = 1215224
 
 ["oss"]
 version = "0.2.5"
