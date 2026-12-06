@@ -1,6 +1,6 @@
 {
   "name": "@ejfkdev/jscd",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "Reverse bytenode .jsc (V8 code cache) to JavaScript",
   "license": "MIT",
   "author": "ejfkdev",

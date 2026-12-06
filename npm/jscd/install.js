@@ -14,8 +14,8 @@ const ASSETS = {
   "darwin-arm64": {
     bins: {
       "jscd": {
-        url: "https://github.com/ejfkdev/jscd/releases/download/v0.3.4/jscd-v0.3.4-macos-arm64",
-        sha256: "eb30f65defe0f29b6a95e3e721d076bc9bb1c935e0630bffaae4631a19804d56",
+        url: "https://github.com/ejfkdev/jscd/releases/download/v0.3.5/jscd-v0.3.5-macos-arm64",
+        sha256: "908c8528ea193a61793dba25709346cb4225764753e1ec7d37872b94c1ce3a01",
         archive: "raw",
         member: null,
         env_prefix: "JSCD",
@@ -25,8 +25,8 @@ const ASSETS = {
   "darwin-x64": {
     bins: {
       "jscd": {
-        url: "https://github.com/ejfkdev/jscd/releases/download/v0.3.4/jscd-v0.3.4-macos-amd64",
-        sha256: "36516a7956f9e9df73ca3c3a889e2f6cc9976a24d0e26eacf7b16e5948839194",
+        url: "https://github.com/ejfkdev/jscd/releases/download/v0.3.5/jscd-v0.3.5-macos-amd64",
+        sha256: "b71ba94b63b7f7bdb6240c1aa56eb4138b64f7f8477328a94855eedd6dbd3de4",
         archive: "raw",
         member: null,
         env_prefix: "JSCD",
@@ -36,8 +36,8 @@ const ASSETS = {
   "linux-arm64": {
     bins: {
       "jscd": {
-        url: "https://github.com/ejfkdev/jscd/releases/download/v0.3.4/jscd-v0.3.4-linux-arm64",
-        sha256: "0af8453353d174b2050e379a2d12ced5d738b62792fc9cfbc39f066d07af501f",
+        url: "https://github.com/ejfkdev/jscd/releases/download/v0.3.5/jscd-v0.3.5-linux-arm64",
+        sha256: "3fe5ae33a5ee3b4fb9e35d50f0758c4509f7959e6704befc08f130593169496c",
         archive: "raw",
         member: null,
         env_prefix: "JSCD",
@@ -47,8 +47,8 @@ const ASSETS = {
   "linux-x64": {
     bins: {
       "jscd": {
-        url: "https://github.com/ejfkdev/jscd/releases/download/v0.3.4/jscd-v0.3.4-linux-amd64",
-        sha256: "3ad834e016c6887da0025561cd5b3193f07712bc5a314e1030b15dc6df449da3",
+        url: "https://github.com/ejfkdev/jscd/releases/download/v0.3.5/jscd-v0.3.5-linux-amd64",
+        sha256: "58797310caa19d4f516b95fc87d5fb3136fc212e96fe4750d5be77f901372c39",
         archive: "raw",
         member: null,
         env_prefix: "JSCD",
@@ -58,8 +58,8 @@ const ASSETS = {
   "win32-arm64": {
     bins: {
       "jscd": {
-        url: "https://github.com/ejfkdev/jscd/releases/download/v0.3.4/jscd-v0.3.4-windows-arm64.exe",
-        sha256: "5280a8934079e7d25efa0612cbbf2ac1cffd42044d8687f5f4edd592eb4645d3",
+        url: "https://github.com/ejfkdev/jscd/releases/download/v0.3.5/jscd-v0.3.5-windows-arm64.exe",
+        sha256: "36cd5a8dc943f93e88f78f1d12d897fc228d0663d641d45765303cd83b92185d",
         archive: "raw",
         member: null,
         env_prefix: "JSCD",
@@ -69,8 +69,8 @@ const ASSETS = {
   "win32-x64": {
     bins: {
       "jscd": {
-        url: "https://github.com/ejfkdev/jscd/releases/download/v0.3.4/jscd-v0.3.4-windows-amd64.exe",
-        sha256: "638694cff02b6bbbf5e850f5026002c0db8cded590a7b51321eb311bc691595f",
+        url: "https://github.com/ejfkdev/jscd/releases/download/v0.3.5/jscd-v0.3.5-windows-amd64.exe",
+        sha256: "9191c2ab35e0e04e689bea4ecdba0d6a3cbd820320b4ab5c04ee3f4256fa5ae1",
         archive: "raw",
         member: null,
         env_prefix: "JSCD",
