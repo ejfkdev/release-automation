@@ -167,33 +167,33 @@ sha256 = "028920de1e0c00992acb4912828df9429d4799e9a400416015895cbebdd5e2be"
 size = 4642980
 
 ["dns"]
-version = "0.3.0"
-tag = "v0.3.0"
+version = "0.4.0"
+tag = "v0.4.0"
 
 [dns.targets."aarch64-apple-darwin"."dns"]
-name = "dns-0.3.0-aarch64-apple-darwin"
-sha256 = "443e5ee8c17a4cfdf6580b7a0a74aca85f33b6d0f226c5a4a4193e374e67bdfb"
-size = 5309824
+name = "dns-0.4.0-aarch64-apple-darwin"
+sha256 = "17c47a22da6e5dfb6fb87678ff9eca63df87586443ef6fdae2e66df06dd0c298"
+size = 9387616
 
 [dns.targets."aarch64-unknown-linux-gnu"."dns"]
-name = "dns-0.3.0-aarch64-unknown-linux-gnu"
-sha256 = "28d15a197caf9fee59bfc2a54b79c1d958643b2f30a661e38f3991bad6ebfc65"
-size = 2236844
+name = "dns-0.4.0-aarch64-unknown-linux-gnu"
+sha256 = "55a3a586f11cad77e5d86e6eea4c89163ec69673529dee978a7ad6eb57044253"
+size = 3139156
 
 [dns.targets."x86_64-apple-darwin"."dns"]
-name = "dns-0.3.0-x86_64-apple-darwin"
-sha256 = "e6e7c5ad86b8b6878fca33960024365f0c7c075e419f49104b4d4bbf371887e7"
-size = 7136240
+name = "dns-0.4.0-x86_64-apple-darwin"
+sha256 = "21496de62470ab5111b6febbe8c7fba406693db46d82aa7fca183d02ecdb1fc3"
+size = 11830240
 
 [dns.targets."x86_64-pc-windows-msvc"."dns"]
-name = "dns-0.3.0-x86_64-pc-windows-msvc.exe"
-sha256 = "a12d6b506d0eba15dfc5784b63c43dbebca353c3bb729c24480ac1e006eb9ab3"
-size = 2180608
+name = "dns-0.4.0-x86_64-pc-windows-msvc.exe"
+sha256 = "7e34b524787a1e137e31de6485a00a6414e2c9021298e70024169f9690ce2f07"
+size = 3561984
 
 [dns.targets."x86_64-unknown-linux-gnu"."dns"]
-name = "dns-0.3.0-x86_64-unknown-linux-gnu"
-sha256 = "b719a71ecbdcb2944f5f1cb3ea0aef22f9ead0f5cec1b16701e3f77a403ae090"
-size = 2477884
+name = "dns-0.4.0-x86_64-unknown-linux-gnu"
+sha256 = "c97d3a6650e9ea243da6aa5cd1b4060c4d20af55e0148a078c03b27c67ff3db6"
+size = 3725116
 
 ["jcdc"]
 version = "0.1.5"

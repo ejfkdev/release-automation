@@ -14,8 +14,8 @@ const ASSETS = {
   "darwin-arm64": {
     bins: {
       "dns": {
-        url: "https://github.com/ejfkdev/dns/releases/download/v0.3.0/dns-0.3.0-aarch64-apple-darwin",
-        sha256: "443e5ee8c17a4cfdf6580b7a0a74aca85f33b6d0f226c5a4a4193e374e67bdfb",
+        url: "https://github.com/ejfkdev/dns/releases/download/v0.4.0/dns-0.4.0-aarch64-apple-darwin",
+        sha256: "17c47a22da6e5dfb6fb87678ff9eca63df87586443ef6fdae2e66df06dd0c298",
         archive: "raw",
         member: null,
         env_prefix: "DNS",
@@ -25,8 +25,8 @@ const ASSETS = {
   "darwin-x64": {
     bins: {
       "dns": {
-        url: "https://github.com/ejfkdev/dns/releases/download/v0.3.0/dns-0.3.0-x86_64-apple-darwin",
-        sha256: "e6e7c5ad86b8b6878fca33960024365f0c7c075e419f49104b4d4bbf371887e7",
+        url: "https://github.com/ejfkdev/dns/releases/download/v0.4.0/dns-0.4.0-x86_64-apple-darwin",
+        sha256: "21496de62470ab5111b6febbe8c7fba406693db46d82aa7fca183d02ecdb1fc3",
         archive: "raw",
         member: null,
         env_prefix: "DNS",
@@ -36,8 +36,8 @@ const ASSETS = {
   "linux-arm64": {
     bins: {
       "dns": {
-        url: "https://github.com/ejfkdev/dns/releases/download/v0.3.0/dns-0.3.0-aarch64-unknown-linux-gnu",
-        sha256: "28d15a197caf9fee59bfc2a54b79c1d958643b2f30a661e38f3991bad6ebfc65",
+        url: "https://github.com/ejfkdev/dns/releases/download/v0.4.0/dns-0.4.0-aarch64-unknown-linux-gnu",
+        sha256: "55a3a586f11cad77e5d86e6eea4c89163ec69673529dee978a7ad6eb57044253",
         archive: "raw",
         member: null,
         env_prefix: "DNS",
@@ -47,8 +47,8 @@ const ASSETS = {
   "linux-x64": {
     bins: {
       "dns": {
-        url: "https://github.com/ejfkdev/dns/releases/download/v0.3.0/dns-0.3.0-x86_64-unknown-linux-gnu",
-        sha256: "b719a71ecbdcb2944f5f1cb3ea0aef22f9ead0f5cec1b16701e3f77a403ae090",
+        url: "https://github.com/ejfkdev/dns/releases/download/v0.4.0/dns-0.4.0-x86_64-unknown-linux-gnu",
+        sha256: "c97d3a6650e9ea243da6aa5cd1b4060c4d20af55e0148a078c03b27c67ff3db6",
         archive: "raw",
         member: null,
         env_prefix: "DNS",
@@ -58,8 +58,8 @@ const ASSETS = {
   "win32-x64": {
     bins: {
       "dns": {
-        url: "https://github.com/ejfkdev/dns/releases/download/v0.3.0/dns-0.3.0-x86_64-pc-windows-msvc.exe",
-        sha256: "a12d6b506d0eba15dfc5784b63c43dbebca353c3bb729c24480ac1e006eb9ab3",
+        url: "https://github.com/ejfkdev/dns/releases/download/v0.4.0/dns-0.4.0-x86_64-pc-windows-msvc.exe",
+        sha256: "7e34b524787a1e137e31de6485a00a6414e2c9021298e70024169f9690ce2f07",
         archive: "raw",
         member: null,
         env_prefix: "DNS",
